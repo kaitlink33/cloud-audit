@@ -1,0 +1,22 @@
+# cloud-audit-tool configuration
+# Copy to config.yaml and fill in your values, or use environment variables.
+
+aws:
+  profile: default          # AWS CLI named profile
+  region: us-east-1         # Default region
+  checks:                   # Checks to run (comment out to skip)
+    - iam
+    - s3
+    - ec2
+    - cloudtrail
+    - security_groups
+    - mfa
+
+crowdstrike:
+  base_url: https://api.crowdstrike.com   # Change for GovCloud tenants
+  # client_id and client_secret are read from environment variables:
+  # CROWDSTRIKE_CLIENT_ID and CROWDSTRIKE_CLIENT_SECRET
+
+report:
+  output_format: both       # json | html | both
+  output_dir: reports
