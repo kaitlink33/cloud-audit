@@ -1,4 +1,4 @@
-# 🛡️ Cloud Security Audit Tool
+# Cloud Security Audit Tool
 
 A Python-based security audit tool for **AWS** and **CrowdStrike Falcon** environments. Designed for security analysts to quickly identify misconfigurations, coverage gaps, and policy violations — with output as both JSON and a styled HTML report.
 
